@@ -1,2 +1,2 @@
 # python-practice
-"Daily Python practice solutions"
+Daily Python practice solutions
